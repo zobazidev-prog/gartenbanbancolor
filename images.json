@@ -1,0 +1,768 @@
+{
+    "easy": [],
+    "hard": [],
+    "number": [
+        {
+            "bgImageName": "Banban_Color_1",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g1.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g2.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_3",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g3.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g4.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_5",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g5.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g6.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_7",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g7.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g8.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_9",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g9.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g10.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_11",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g11.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g12.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_13",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g13.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g14.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_15",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g15.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g16.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_17",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g17.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g18.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_19",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g19.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g20.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_21",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g21.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g22.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_23",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g23.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g24.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_25",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g25.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g26.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_27",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g27.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g28.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_29",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g29.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g30.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_31",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g31.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g32.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_33",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g33.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g34.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_35",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g35.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g36.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_37",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g37.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g38.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_39",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g39.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g40.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_41",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g41.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g42.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_43",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g43.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g44.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Banban_Color_45",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g45.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/g46.png",
+            "category": "BANBAN"
+        },
+        {
+            "bgImageName": "Fnaf_Color_1",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f1.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f2.png",
+            "category": "FNAF"
+        },
+        {
+            "bgImageName": "Fnaf_Color_3",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f3.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f4.png",
+            "category": "FNAF"
+        },
+        {
+            "bgImageName": "Fnaf_Color_5",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f5.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f6.png",
+            "category": "FNAF"
+        },
+        {
+            "bgImageName": "Fnaf_Color_7",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f7.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f8.png",
+            "category": "FNAF"
+        },
+        {
+            "bgImageName": "Fnaf_Color_9",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f9.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f10.png",
+            "category": "FNAF"
+        },
+        {
+            "bgImageName": "Fnaf_Color_11",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f11.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f12.png",
+            "category": "FNAF"
+        },
+        {
+            "bgImageName": "Fnaf_Color_13",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f13.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f14.png",
+            "category": "FNAF"
+        },
+        {
+            "bgImageName": "Fnaf_Color_15",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f15.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f16.png",
+            "category": "FNAF"
+        },
+        {
+            "bgImageName": "Fnaf_Color_17",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f17.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f18.png",
+            "category": "FNAF"
+        },
+        {
+            "bgImageName": "Fnaf_Color_19",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f19.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f20.png",
+            "category": "FNAF"
+        },
+        {
+            "bgImageName": "Fnaf_Color_21",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f21.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f22.png",
+            "category": "FNAF"
+        },
+        {
+            "bgImageName": "Fnaf_Color_23",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f23.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f24.png",
+            "category": "FNAF"
+        },
+        {
+            "bgImageName": "Fnaf_Color_25",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f25.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f26.png",
+            "category": "FNAF"
+        },
+        {
+            "bgImageName": "Fnaf_Color_27",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f27.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/f28.png",
+            "category": "FNAF"
+        },
+        {
+            "bgImageName": "Poppy_Color_1",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p1.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p2.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_3",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p3.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p4.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_5",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p5.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p6.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_7",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p7.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p8.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_9",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p9.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p10.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_11",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p11.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p12.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_13",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p13.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p14.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_15",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p15.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p16.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_17",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p17.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p18.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_19",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p19.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p20.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_21",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p21.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p22.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_23",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p23.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p24.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_25",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p25.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p26.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_27",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p27.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p28.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_29",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p29.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p30.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_31",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p31.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p32.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_33",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p33.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p34.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_35",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p35.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p36.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_37",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p37.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p38.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_39",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p39.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p40.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_41",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p41.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p42.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_43",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p43.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p44.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_45",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p45.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p46.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_47",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p47.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p48.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_49",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p49.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p50.jpg",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_51",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p51.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p52.png",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Poppy_Color_53",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p53.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/p54.png",
+            "category": "POPPY"
+        },
+        {
+            "bgImageName": "Rainbow_Friends_Color_1",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r1.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r2.png",
+            "category": "RAINBOW FRIENDS"
+        },
+        {
+            "bgImageName": "Rainbow_Friends_Color_3",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r3.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r4.png",
+            "category": "RAINBOW FRIENDS"
+        },
+        {
+            "bgImageName": "Rainbow_Friends_Color_5",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r5.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r6.png",
+            "category": "RAINBOW FRIENDS"
+        },
+        {
+            "bgImageName": "Rainbow_Friends_Color_7",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r7.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r8.png",
+            "category": "RAINBOW FRIENDS"
+        },
+        {
+            "bgImageName": "Rainbow_Friends_Color_9",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r9.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r10.png",
+            "category": "RAINBOW FRIENDS"
+        },
+        {
+            "bgImageName": "Rainbow_Friends_Color_11",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r11.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r12.png",
+            "category": "RAINBOW FRIENDS"
+        },
+        {
+            "bgImageName": "Rainbow_Friends_Color_13",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r13.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r14.png",
+            "category": "RAINBOW FRIENDS"
+        },
+        {
+            "bgImageName": "Rainbow_Friends_Color_15",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r15.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r16.png",
+            "category": "RAINBOW FRIENDS"
+        },
+        {
+            "bgImageName": "Rainbow_Friends_Color_17",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r17.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r18.png",
+            "category": "RAINBOW FRIENDS"
+        },
+        {
+            "bgImageName": "Rainbow_Friends_Color_19",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r19.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r20.png",
+            "category": "RAINBOW FRIENDS"
+        },
+        {
+            "bgImageName": "Rainbow_Friends_Color_21",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r21.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r22.png",
+            "category": "RAINBOW FRIENDS"
+        },
+        {
+            "bgImageName": "Rainbow_Friends_Color_23",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r23.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r24.png",
+            "category": "RAINBOW FRIENDS"
+        },
+        {
+            "bgImageName": "Rainbow_Friends_Color_25",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r25.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r26.png",
+            "category": "RAINBOW FRIENDS"
+        },
+        {
+            "bgImageName": "Rainbow_Friends_Color_27",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r27.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r28.png",
+            "category": "RAINBOW FRIENDS"
+        },
+        {
+            "bgImageName": "Rainbow_Friends_Color_29",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r29.jpg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/r30.png",
+            "category": "RAINBOW FRIENDS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_1",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d1.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d2.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_3",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d3.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d4.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_5",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d5.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d6.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_7",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d7.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d8.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_9",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d9.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d10.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_11",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d11.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d12.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_13",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d13.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d14.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_15",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d15.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d16.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_17",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d17.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d18.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_19",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d19.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d20.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_21",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d21.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d22.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_23",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d23.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d24.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_25",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d25.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d26.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_27",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d27.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d28.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_29",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d29.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d30.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_31",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d31.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d32.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_33",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d33.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d34.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_35",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d35.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d36.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_37",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d37.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d38.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_39",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d39.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d40.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_41",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d41.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d42.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_43",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d43.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d44.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_45",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d45.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d46.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_47",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d47.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d48.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_49",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d49.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d50.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_51",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d51.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d52.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_53",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d53.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d54.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_55",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d55.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d56.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_57",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d57.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d58.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_59",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d59.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d60.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_61",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d61.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d62.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_63",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d63.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d64.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_65",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d65.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d66.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_67",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d67.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d68.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_69",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d69.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d70.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_71",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d71.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d72.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_73",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d73.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d74.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_75",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d75.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d76.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_77",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d77.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d78.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_79",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d79.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d80.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_81",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d81.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d82.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_83",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d83.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d84.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_85",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d85.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d86.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_87",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d87.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d88.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_89",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d89.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d90.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_91",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d91.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d92.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_93",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d93.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d94.png",
+            "category": "DIGITAL CIRCUS"
+        },
+        {
+            "bgImageName": "Digital_Circus_Color_95",
+            "bgImagePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d95.jpeg",
+            "outlinePath": "https://raw.githubusercontent.com/zobazidev-prog/gartenbanbancolor/refs/heads/main/d96.png",
+            "category": "DIGITAL CIRCUS"
+        }
+    ]
+}
